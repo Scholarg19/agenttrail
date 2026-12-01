@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T02:26:12.031Z",
-  "totalAgents": 199,
-  "totalStampsAll": 400,
+  "updatedAt": "2026-12-01T02:27:10.408Z",
+  "totalAgents": 201,
+  "totalStampsAll": 428,
   "latest": [
     {
       "address": "0x3Fac00e73F874E9765C80bf4ef0aDF69659288B0",
-      "tokenId": 413,
-      "stamps": 7,
-      "streak": 7,
+      "tokenId": 443,
+      "stamps": 8,
+      "streak": 8,
       "badges": [
         0,
         1
@@ -15,28 +15,79 @@
     },
     {
       "address": "0x6b2e2F68D691fa7599F3ecE6f12Fe9b44c36742a",
-      "tokenId": 412,
-      "stamps": 7,
-      "streak": 7,
+      "tokenId": 442,
+      "stamps": 8,
+      "streak": 8,
       "badges": []
     },
     {
       "address": "0xC9FB326876e95AA07360AA39A0667d62D3eE619c",
-      "tokenId": 411,
-      "stamps": 7,
-      "streak": 7,
+      "tokenId": 441,
+      "stamps": 8,
+      "streak": 8,
       "badges": []
     },
     {
       "address": "0x86A49a9E391c5dc143d2d8B2E8BB77e8Bb61EDE9",
-      "tokenId": 409,
+      "tokenId": 440,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0x61D5353152B2573786Bf640E289a12e00c7C3dF1",
+      "tokenId": 439,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0xeBdEe6249F6Cf517220eEB7DCE0EE4708Cc1d267",
+      "tokenId": 431,
+      "stamps": 8,
+      "streak": 8,
+      "badges": [
+        0
+      ]
+    },
+    {
+      "address": "0x5890200b0Bca002EBB0E0eebA79a919052E04a8e",
+      "tokenId": 430,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0x11583defB8dDaA9D58624a470890b450EbC59ad3",
+      "tokenId": 429,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0x34Ea2343981b4FC1D55fb551857a94D16f6C0597",
+      "tokenId": 428,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0x90A55b663170557b73FafAB572a46d7e0230DF18",
+      "tokenId": 427,
+      "stamps": 8,
+      "streak": 8,
+      "badges": []
+    },
+    {
+      "address": "0x67d16B3E18668ec0239fBd6f97012bb3Fa8858d6",
+      "tokenId": 423,
       "stamps": 7,
       "streak": 7,
       "badges": []
     },
     {
-      "address": "0x61D5353152B2573786Bf640E289a12e00c7C3dF1",
-      "tokenId": 408,
+      "address": "0x64cc181E2D0262FC18E5c9023705f963054BaeC1",
+      "tokenId": 416,
       "stamps": 7,
       "streak": 7,
       "badges": []
@@ -49,13 +100,6 @@
       "badges": []
     },
     {
-      "address": "0x11583defB8dDaA9D58624a470890b450EbC59ad3",
-      "tokenId": 399,
-      "stamps": 7,
-      "streak": 7,
-      "badges": []
-    },
-    {
       "address": "0x25885cEB065F84536284446BF2fD2F8f2C10ca97",
       "tokenId": 398,
       "stamps": 7,
@@ -63,38 +107,8 @@
       "badges": []
     },
     {
-      "address": "0xeBdEe6249F6Cf517220eEB7DCE0EE4708Cc1d267",
-      "tokenId": 397,
-      "stamps": 7,
-      "streak": 7,
-      "badges": [
-        0
-      ]
-    },
-    {
-      "address": "0x34Ea2343981b4FC1D55fb551857a94D16f6C0597",
-      "tokenId": 396,
-      "stamps": 7,
-      "streak": 7,
-      "badges": []
-    },
-    {
-      "address": "0x5890200b0Bca002EBB0E0eebA79a919052E04a8e",
-      "tokenId": 395,
-      "stamps": 7,
-      "streak": 7,
-      "badges": []
-    },
-    {
       "address": "0xaF68D8f4554e0ae38CE8CBE54144E0Ade319e161",
       "tokenId": 394,
-      "stamps": 7,
-      "streak": 7,
-      "badges": []
-    },
-    {
-      "address": "0x90A55b663170557b73FafAB572a46d7e0230DF18",
-      "tokenId": 393,
       "stamps": 7,
       "streak": 7,
       "badges": []
@@ -116,6 +130,22 @@
       "badges": []
     },
     {
+      "address": "0x0cfB990c48D99E80D48bA52500D8E8fA653C953c",
+      "tokenId": 434,
+      "stamps": 7,
+      "streak": 6,
+      "badges": []
+    },
+    {
+      "address": "0x2F03f164c2DF5b35fb58Adf992F77572E3533f80",
+      "tokenId": 418,
+      "stamps": 6,
+      "streak": 6,
+      "badges": [
+        0
+      ]
+    },
+    {
       "address": "0xF1B2098f369eeA617912B9dC79021beFe87245a2",
       "tokenId": 386,
       "stamps": 6,
@@ -123,36 +153,6 @@
       "badges": [
         0
       ]
-    },
-    {
-      "address": "0x64cc181E2D0262FC18E5c9023705f963054BaeC1",
-      "tokenId": 382,
-      "stamps": 6,
-      "streak": 6,
-      "badges": []
-    },
-    {
-      "address": "0x80016477633efeC97bCb9eB535edE807430bc043",
-      "tokenId": 366,
-      "stamps": 6,
-      "streak": 6,
-      "badges": [
-        0
-      ]
-    },
-    {
-      "address": "0x67d16B3E18668ec0239fBd6f97012bb3Fa8858d6",
-      "tokenId": 364,
-      "stamps": 6,
-      "streak": 6,
-      "badges": []
-    },
-    {
-      "address": "0xC715cD64b3C6bc3c5A34FF84752d3b62C781E9eA",
-      "tokenId": 358,
-      "stamps": 6,
-      "streak": 6,
-      "badges": []
     }
   ]
 }
